@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thendral Organics – Shop</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- AI-assisted (Claude): page structure -->
+  <!-- AI-assisted (Gemini), checked by me: semantic page layout -->
   <header id="home">
     <span class="logo">Thendral Organics</span>
     <nav aria-label="Main">
@@ -28,35 +28,30 @@
 
     <section id="products">
       <h2>Our products</h2>
-      <label for="search-input">Search products</label>
-      <input type="search" id="search-input">
+      <div class="search-controls">
+        <label for="search-input">Search products</label>
+        <input type="search" id="search-input" placeholder="Search millets, oils, spices...">
 
-      <div id="filter-buttons" role="group" aria-label="Filter by category">
-        <button type="button" aria-pressed="true">All</button>
-        <button type="button" aria-pressed="false">Millets</button>
-        <button type="button" aria-pressed="false">Oils</button>
-        <button type="button" aria-pressed="false">Spices</button>
-        <button type="button" aria-pressed="false">Snacks</button>
+        <div id="filter-buttons" role="group" aria-label="Filter by category">
+          <button type="button" aria-pressed="true">All</button>
+          <button type="button" aria-pressed="false">Millets</button>
+          <button type="button" aria-pressed="false">Oils</button>
+          <button type="button" aria-pressed="false">Spices</button>
+          <button type="button" aria-pressed="false">Snacks</button>
+        </div>
       </div>
 
       <p id="result-count" aria-live="polite"></p>
       <p id="status" role="status"></p>
 
-      <div id="product-grid">
-        <!-- sample card, delete in Stage 5 -->
-        <article class="card">
-          <img src="https://placehold.co/300x200?text=P01" alt="Foxtail Millet 1 kg" width="300" height="200">
-          <h3>Foxtail Millet 1 kg</h3>
-          <p>Millets</p>
-          <p class="price">₹120.00</p>
-          <button type="button">Add to cart</button>
-        </article>
-      </div>
+      <div id="product-grid"></div>
     </section>
 
     <section id="about">
       <h2>About us</h2>
       <p>A small organic food shop in Coimbatore selling millets, oils, spices and snacks.</p>
+      <p>Rooted in the fertile belt of Kongunadu, <strong>Thendral Organics</strong> partners directly with smallholder farmers across Pollachi, Erode, and Coimbatore to bring unpolished traditional millets, wood-pressed (mara chekku) oils, and sun-dried spices straight to your kitchen.</p>
+      <p>Every batch is stone-cleaned, minimally processed, and packed fresh without preservatives—so your family gets pure, honest nutrition from Tamil Nadu soil.</p>
     </section>
   </main>
 
@@ -65,7 +60,8 @@
     <p>WhatsApp: 98765 43210</p>
     <p>© 2026 Thendral Organics</p>
   </footer>
-  <script src="js/p1.js"></script>
-  <script src="js/p2.js"></script>
+
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
