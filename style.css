@@ -21,7 +21,7 @@ header {
   background: white;
   border-bottom: 4px solid #2E7D32;
 }
-.logo { font-size: 1.3rem; font-weight: bold; color: #2E7D32; }
+.logo { font-size: 1.3rem; font-weight: bold; color: #835817; }
 nav { display: flex; flex-wrap: wrap; gap: 16px; }
 a { color: #2E7D32; }
 .cart { margin: 0; font-weight: bold; }
