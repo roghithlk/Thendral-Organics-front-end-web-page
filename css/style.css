@@ -1,0 +1,252 @@
+:root {
+  --green: #2E7D32;
+  --cream: #FFF8E1;
+  --text: #1B1B1B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--cream);
+  color: var(--text);
+}
+
+/* AI-assisted (Gemini), checked by me: header, navigation and cart summary */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 12px 16px;
+  background: white;
+  border-bottom: 4px solid var(--green);
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--green);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+a {
+  color: var(--green);
+}
+
+.cart {
+  margin: 0;
+  font-weight: bold;
+}
+
+/* AI-assisted (Gemini), checked by me: hero banner */
+.hero {
+  padding: 40px 16px;
+  background: var(--green);
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.shop-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 24px;
+  background: white;
+  color: var(--green);
+  text-decoration: none;
+  border-radius: 24px;
+  font-weight: bold;
+}
+
+#products, #about, footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* AI-assisted (Gemini), checked by me: centered search and filter bar */
+.search-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.search-controls input {
+  width: 100%;
+  max-width: 440px;
+  padding: 10px;
+  font: inherit;
+  border: 2px solid var(--green);
+  border-radius: 8px;
+}
+
+#filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+#result-count,
+#status {
+  text-align: center;
+}
+
+button {
+  padding: 10px 16px;
+  font: inherit;
+  background: white;
+  color: var(--text);
+  border: 2px solid var(--green);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"],
+.card button {
+  background: var(--green);
+  color: white;
+}
+
+/* Mobile-first responsive product grid: 1 column on phones */
+#product-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* AI-assisted (Gemini), checked by me: product card styling */
+.card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 8px 0 0;
+  font-size: 1.05rem;
+}
+
+.card p {
+  margin: 4px 0;
+}
+
+.card .price {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.card button {
+  margin-top: auto;
+}
+
+.card button:disabled {
+  background: #ddd;
+  color: #333;
+  border-color: #999;
+  cursor: not-allowed;
+}
+
+/* AI-assisted (Gemini), checked by me: quantity reduce/increase controls on card */
+.qty-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.qty-controls button {
+  padding: 8px 14px;
+  font-weight: bold;
+}
+
+.qty-controls span {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.out {
+  color: #B71C1C;
+  font-weight: bold;
+}
+
+.no-match {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* AI-assisted (Gemini), checked by me: about section styling */
+#about {
+  background: white;
+  border-radius: 12px;
+  margin-top: 24px;
+  border-left: 6px solid var(--green);
+}
+
+/* AI-assisted (Gemini), checked by me: keyboard focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 3px;
+}
+
+.hero a:focus-visible {
+  outline-color: white;
+}
+
+/* Tablet breakpoint: 2 columns from 600px */
+@media (min-width: 600px) {
+  #product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+}
+
+/* Desktop breakpoint: 4 columns from 1024px */
+@media (min-width: 1024px) {
+  #product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
