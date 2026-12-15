@@ -20,7 +20,6 @@ body {
   color: var(--text);
 }
 
-/* AI-assisted (Gemini), checked by me: header, navigation and cart summary */
 header {
   display: flex;
   flex-wrap: wrap;
@@ -142,7 +141,7 @@ button[aria-pressed="true"],
   color: white;
 }
 
-/* Mobile-first responsive product grid: 1 column on phones */
+/* Mobile-first responsive product grid: 1 column on phones using a media query */
 #product-grid {
   display: grid;
   grid-template-columns: 1fr;
