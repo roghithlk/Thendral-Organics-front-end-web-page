@@ -1,5 +1,5 @@
 [
-  { "id": "P01", "name": "Foxtail Millet 1 kg", "category": "Millets", "price": 120, "inStock": true },
+  { "id": "P01", "name": "Foxtail Millet 1 kg", "category": "Millets", "price": 120, "inStock": true, "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdkWEqJuMjMGee_heT3ViK71higdLlJzR04sb5XAnkicry2-Vht1LBflXQ&s=10" },
   { "id": "P02", "name": "Little Millet 1 kg", "category": "Millets", "price": 110, "inStock": true },
   { "id": "P03", "name": "Kodo Millet 1 kg", "category": "Millets", "price": 130, "inStock": false },
   { "id": "P04", "name": "Cold-pressed Groundnut Oil 1 L", "category": "Oils", "price": 320, "inStock": true },
