@@ -51,7 +51,7 @@ function renderProducts() {
     card.className = "card";
 
     const img = document.createElement("img");
-    img.src = `https://placehold.co/300x200?text=${encodeURIComponent(product.id)}`;
+    img.src = product.image || `https://placehold.co/300x200?text=${encodeURIComponent(product.id)}`;
     img.alt = product.name;
     img.width = 300;
     img.height = 200;
